@@ -176,7 +176,8 @@ history since 0.18.1][].
 
 **Other changes**:
 
-- ...
+- Fixed Hugo 0.169+ deprecation notices for `.Params.description` from the page,
+  list, and print layouts, which now use `.Description` ([#2906][]).
 
 [**Experimental**](#experimental):
 
@@ -186,6 +187,7 @@ history since 0.18.1][].
 
 - ...
 
+[#2906]: https://github.com/docsy/docsy/issues/2906
 [0.19.0]: https://github.com/docsy/docsy/releases/latest?FIXME=v0.19.0
 [git history since 0.18.1]:
   https://github.com/docsy/docsy/compare/v0.18.1...main
